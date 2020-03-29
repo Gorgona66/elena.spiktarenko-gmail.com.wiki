@@ -5,7 +5,7 @@
 Релизация:
 1) во view(главный вид страницы) размещаю блоки со своими идентификаторами
  и кнопки для старта обработки 
-<pre><code>
+<pre>
  <div id="pr_all_header_2" class="pr_all_header2 pr_border">
                 <?php
                 $f=ActiveForm::begin(['options' => ['class' => 'form-horizontal']]); ?>
