@@ -3,27 +3,19 @@
 которые должны заполняться одним экшеном контроллера
 
 Релизация:
-
 1) во view(главный вид страницы) размещаю блоки со своими идентификаторами
  и кнопки для старта обработки 
-
-<pre><code> <div id="pr_all_header_2" class="pr_all_header2 pr_border">
-
+<pre><code>
+ <div id="pr_all_header_2" class="pr_all_header2 pr_border">
                 <?php
-
                 $f=ActiveForm::begin(['options' => ['class' => 'form-horizontal']]); ?>
                 <div  style = "margin-top:80px; text-transform: uppercase;">
                     <?= $f->field($model,'number') ?>
                     <?= Html::submitButton('Поиск', ['class' => 'btn btn-primary', 'on_click' => 'click_found()']) ?>
                 </div>
-
                 <?php ActiveForm::end();
                 ?>
-
-
             </div>
-
-
  <div id = "pr_left" class = "pr_left pr_border"> Ищем номер
         <?php
         Pjax::begin(['id' => 'articul_show','enablePushState' => 'false']);
@@ -40,7 +32,6 @@
                 Pjax::begin(['id' => 'manufacturer_left','enablePushState' => 'false']);
                 Pjax::end();
             ?>
-
                 </div>
         </div>
              <div id="pr_left_2" class="pr_border" >
@@ -48,12 +39,9 @@
                  Pjax::begin(['id' => 'brend_spisok','enablePushState' => 'false']);
                  Pjax::end();
                  ?>
-
-            </div>
+           </div>
     </div>
-
  <div id = pr_right class = "pr_right pr_border" style = " margin-top : 100px;" >
-
          <h4 id ="group1_h4" style="font-weight: bold;">Предложения на нашем складе </h4>
         <?php
         Pjax::begin(['id' => 'group1','enablePushState' => 'false']);
@@ -79,7 +67,6 @@
         Pjax::begin(['id' => 'group4','enablePushState' => 'false']);
         Pjax::end();
         ?>
-
     </div>
   </code></pre>  
 2) В js файле
