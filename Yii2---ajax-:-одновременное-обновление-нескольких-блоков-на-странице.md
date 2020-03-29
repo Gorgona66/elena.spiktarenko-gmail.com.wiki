@@ -24,8 +24,7 @@ AJAX Yii2 применение
             </div>
 
 
- <div id = "pr_left" class = "pr_left pr_border">
-        Ищем номер
+ <div id = "pr_left" class = "pr_left pr_border"> Ищем номер
         <?php
         Pjax::begin(['id' => 'articul_show','enablePushState' => 'false']);
         Pjax::end();
