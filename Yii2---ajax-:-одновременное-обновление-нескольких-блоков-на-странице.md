@@ -1,4 +1,4 @@
-AJAX Yii2 применение
+<AJAX Yii2 применение
 во вьюхе много div,
 которые должны заполняться одним экшеном контроллера
 
@@ -7,7 +7,7 @@ AJAX Yii2 применение
 1) во view(главный вид страницы) размещаю блоки со своими идентификаторами
  и кнопки для старта обработки 
 
- <div id="pr_all_header_2" class="pr_all_header2 pr_border">
+<pre><code> <div id="pr_all_header_2" class="pr_all_header2 pr_border">
 
                 <?php
 
@@ -81,9 +81,9 @@ AJAX Yii2 применение
         ?>
 
     </div>
-    
+  </code></pre>  
 2) В js файле
-
+<pre><code>
 function showArticul(){
     // показываем производителей на странице в левом углу
     var url_here = document.location.href;
@@ -443,9 +443,9 @@ $(document).ready(function() {
 
 })
 
-
+</code></pre>
 Разберем подробно одну из функций 
-
+<pre><code>
 function found_choise_brend()
 {
 
@@ -505,14 +505,14 @@ function found_choise_brend()
 //    ready_document();
 }
 
-
+</code></pre>
 3) В контроллере: 
 
 Здесь декодируются из json наши данные. Выбираются Данные, которые должны отражаться во вью. Формируется массив render, 
 где каждый элемент массива - отдельный рендер вида с данными. 
 После этого render опять шифруется json и возвращается назад для дальнейшей обработки javascript-ом
 
-
+<pre><code>
  public function actionFoundArticulBrend() // поиск по артикулу и бренду
     {
 
@@ -622,10 +622,10 @@ function found_choise_brend()
            
     }
 
-
+</code></pre>
 или экшен попроще
 
-
+<pre><code>
  public function actionShowBrendLeft()
     {
         // находим бренды для страницы (когда будет несколько источников - объединять и сортировать массив)
@@ -650,4 +650,4 @@ function found_choise_brend()
                 'articul'   => $articul,
             ]);
     }
-
+</code></pre>
