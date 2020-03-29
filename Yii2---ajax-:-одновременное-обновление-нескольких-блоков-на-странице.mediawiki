@@ -68,7 +68,7 @@
         Pjax::end();
         ?>
     </div>
-  </code></pre>  
+  </pre>  
 2) В js файле
 <pre><code>
 function showArticul(){
