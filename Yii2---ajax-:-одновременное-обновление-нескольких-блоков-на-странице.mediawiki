@@ -70,7 +70,7 @@
     </div>
   </pre>  
 2) В js файле
-<pre><code>
+<pre>
 function showArticul(){
     // показываем производителей на странице в левом углу
     var url_here = document.location.href;
@@ -352,23 +352,7 @@ function click_brends_choise(target)
   //  scroolUp();
 }
 
-/*
-function click_found_partners()
-{
-    // другие партнеры
 
-    getPartners();
-    getGroup1();
-    getGroup2();
-    getGroup3();
-    getGroup4();
-    getGroup1Count();
-    getGroup2Count();
-    getGroup3Count();
-    getGroup4Count();
-
-}
-*/
 
 $(document).ready(function() {
 
@@ -430,9 +414,9 @@ $(document).ready(function() {
 
 })
 
-</code></pre>
+</pre>
 Разберем подробно одну из функций 
-<pre><code>
+<pre>
 function found_choise_brend()
 {
 
@@ -492,14 +476,14 @@ function found_choise_brend()
 //    ready_document();
 }
 
-</code></pre>
+</pre>
 3) В контроллере: 
 
 Здесь декодируются из json наши данные. Выбираются Данные, которые должны отражаться во вью. Формируется массив render, 
 где каждый элемент массива - отдельный рендер вида с данными. 
 После этого render опять шифруется json и возвращается назад для дальнейшей обработки javascript-ом
 
-<pre><code>
+<pre>
  public function actionFoundArticulBrend() // поиск по артикулу и бренду
     {
 
@@ -609,10 +593,10 @@ function found_choise_brend()
            
     }
 
-</code></pre>
+</pre>
 или экшен попроще
 
-<pre><code>
+<pre>
  public function actionShowBrendLeft()
     {
         // находим бренды для страницы (когда будет несколько источников - объединять и сортировать массив)
@@ -637,4 +621,4 @@ function found_choise_brend()
                 'articul'   => $articul,
             ]);
     }
-</code></pre>
+</pre>
